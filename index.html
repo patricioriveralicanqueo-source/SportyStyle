@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportyStyle - Tienda Deportiva</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header con autenticación -->
+    <header>
+        <h1>🏃 SportyStyle</h1>
+        <nav>
+            <button id="loginBtn">Iniciar Sesión</button>
+            <button id="logoutBtn" style="display:none;">Cerrar Sesión</button>
+            <span id="userInfo"></span>
+        </nav>
+    </header>
+
+    <!-- Mensaje de bienvenida -->
+    <div id="welcomeBanner" style="display:none;"></div>
+
+    <!-- Sección de productos -->
+    <main>
+        <h2>Nuestros Productos</h2>
+        
+        <section class="categoria">
+            <h3>👕 Camisetas Deportivas</h3>
+            <div class="productos-grid" id="camisetas"></div>
+        </section>
+
+        <section class="categoria">
+            <h3>👖 Pantalones Deportivos</h3>
+            <div class="productos-grid" id="pantalones"></div>
+        </section>
+
+        <section class="categoria">
+            <h3>🎒 Accesorios</h3>
+            <div class="productos-grid" id="accesorios"></div>
+        </section>
+    </main>
+
+    <!-- Carrito de compras -->
+    <aside id="carrito">
+        <h2>🛒 Tu Carrito</h2>
+        <div id="itemsCarrito">
+            <p>No hay productos en el carrito</p>
+        </div>
+        <div id="totalCarrito">
+            <strong>Total: $0.00</strong>
+        </div>
+        <button id="btnPagar" style="display:none;">Proceder al Pago</button>
+    </aside>
+
+    <!-- Formulario de pago (oculto inicialmente) -->
+    <section id="seccionPago" style="display:none;">
+        <h2>💳 Datos de Pago y Envío</h2>
+        <form id="formularioPago">
+            <label>Nombre completo:</label>
+            <input type="text" id="nombre" required>
+
+            <label>Dirección de envío:</label>
+            <input type="text" id="direccion" required>
+
+            <label>Correo electrónico:</label>
+            <input type="email" id="email" required>
+
+            <label>Teléfono (9 dígitos):</label>
+            <input type="tel" id="telefono" pattern="[0-9]{9}" required>
+
+            <button type="submit">Confirmar Compra</button>
+        </form>
+    </section>
+
+    <!-- Confirmación de compra -->
+    <section id="confirmacion" style="display:none;">
+        <h2>✅ ¡Gracias por tu compra!</h2>
+        <div id="detallesConfirmacion"></div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://cdn.auth0.com/js/auth0-spa-js/2.0/auth0-spa-js.production.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

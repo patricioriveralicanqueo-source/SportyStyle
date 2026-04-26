@@ -1,0 +1,325 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #2D2D2D;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+header h1 {
+    font-size: 1.8rem;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+header button {
+    padding: 0.5rem 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#loginBtn {
+    background-color: #FF6B35;
+    color: white;
+}
+
+#loginBtn:hover {
+    background-color: #e55a2b;
+}
+
+#logoutBtn {
+    background-color: #dc3545;
+    color: white;
+}
+
+#logoutBtn:hover {
+    background-color: #c82333;
+}
+
+#userInfo {
+    color: #FF6B35;
+    font-weight: bold;
+}
+
+/* Banner bienvenida */
+#welcomeBanner {
+    background-color: #FF6B35;
+    color: white;
+    padding: 1rem 2rem;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+#welcomeBanner strong {
+    font-size: 1.2rem;
+}
+
+/* Main */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+main h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #2D2D2D;
+}
+
+/* Categorías */
+.categoria {
+    margin-bottom: 3rem;
+}
+
+.categoria h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid #FF6B35;
+    color: #2D2D2D;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Tarjeta de producto */
+.producto-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.producto-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.producto-card h4 {
+    margin: 0.5rem 0;
+    font-size: 1.2rem;
+    color: #2D2D2D;
+}
+
+.producto-card p {
+    color: #666;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.producto-card .precio {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #FF6B35;
+    margin: 0.8rem 0;
+}
+
+.btn-agregar {
+    background-color: #FF6B35;
+    color: white;
+    border: none;
+    padding: 0.6rem 2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    width: 100%;
+}
+
+.btn-agregar:hover {
+    background-color: #e55a2b;
+}
+
+/* Carrito */
+#carrito {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#carrito h2 {
+    margin-bottom: 1.5rem;
+    color: #FF6B35;
+    font-size: 1.5rem;
+}
+
+#itemsCarrito ul {
+    list-style: none;
+}
+
+#itemsCarrito li {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #eee;
+    font-size: 1.1rem;
+}
+
+#totalCarrito {
+    margin: 1.5rem 0;
+    font-size: 1.3rem;
+    text-align: right;
+}
+
+#btnPagar {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: bold;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+#btnPagar:hover {
+    background-color: #218838;
+}
+
+/* Formulario de pago */
+#seccionPago {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#seccionPago h2 {
+    color: #FF6B35;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+#formularioPago label {
+    display: block;
+    margin-top: 1.2rem;
+    font-weight: bold;
+    color: #2D2D2D;
+}
+
+#formularioPago input {
+    width: 100%;
+    padding: 0.7rem;
+    margin-top: 0.3rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+#formularioPago input:focus {
+    border-color: #FF6B35;
+    outline: none;
+}
+
+#formularioPago button {
+    margin-top: 2rem;
+    background-color: #FF6B35;
+    color: white;
+    border: none;
+    padding: 0.8rem 2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: bold;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+#formularioPago button:hover {
+    background-color: #e55a2b;
+}
+
+/* Confirmación */
+#confirmacion {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #d4edda;
+    border: 2px solid #c3e6cb;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#confirmacion h2 {
+    color: #155724;
+    margin-bottom: 1.5rem;
+}
+
+#confirmacion h3 {
+    margin-top: 1.5rem;
+    color: #155724;
+}
+
+#confirmacion ul {
+    list-style: none;
+    margin: 1rem 0;
+}
+
+#confirmacion li {
+    padding: 0.5rem 0;
+    font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .productos-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    #carrito, #seccionPago, #confirmacion {
+        margin: 1rem;
+        padding: 1rem;
+    }
+}
